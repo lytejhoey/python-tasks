@@ -12,13 +12,13 @@ student_results_info=student_results(student_name, 20,90,89,67, School=Student_S
 
 Name= student_results_info[0]
 Average=student_results_info[1]
-School=student_results_info[2]["School"]
+Student_School=student_results_info[2]["School"]
 Student_Class=student_results_info[2]["Class"]
 Student_Subject_Combination=student_results_info[2]["Subject"]
 
 print("Name:",Name)
 print("Average:",Average)
-print("School:",School)
+print("School:",Student_School)
 print("Class:",Student_Class)
 print("Subject_Combination:",Student_Subject_Combination)
 
