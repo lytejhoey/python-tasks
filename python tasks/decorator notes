@@ -1,0 +1,5 @@
+### 4. Function Call Counter Decorator
+- Created a custom decorator using closures.
+- Used nonlocal to maintain a persistent call count.
+- Used functools.wraps to preserve function metadata.
+- Used *args and **kwargs for flexible argument forwarding.
