@@ -36,3 +36,11 @@
 #answer = calculate()
 #print("Final:", answer)
 
+dict={
+    "Name":"Jerry",
+    "Age":45,
+}
+
+number=120
+new_number=number*dict["Age"]
+print(new_number)
